@@ -6,6 +6,4 @@ Interactive map of arousal and valence in parliamentary speeches, by country, ye
 
 Live page: https://antoinechss.github.io/parliament-heat-monitor/
 
-Hi!ckathon #7 GitHub repository: PASTE_THE_LINK_HERE
-
 Map outlines: Natural Earth (public domain).
